@@ -1,7 +1,7 @@
 {
   "name": "clay-ink",
-  "version": "1.0.0",
-  "description": "Two Claude-inspired themes for Mira. Paper pairs warm ivory with terracotta. Ink brings the same palette to soft charcoal. Includes syntax and terminal colors. No permissions required.",
+  "version": "1.1.0",
+  "description": "Eight themes for Mira, including a Claude-inspired light and dark pair, plus Ember, an optional pixel fox. No permissions required.",
   "author": {
     "name": "huaisu17"
   },
@@ -18,15 +18,30 @@
       "apiVersion": 1,
       "displayName": "Clay & Ink",
       "displayNameZh": "陶墨 · Claude 风格主题",
-      "descriptionZh": "浅色「Paper」用暖白纸色衬托陶橙，深色「Ink」用炭灰搭配柔和杏橙。两套配色覆盖对话、代码和终端。无需权限，可在「设置 › 外观与语言」中选用。",
+      "descriptionZh": "八套配色，含 Claude 桌面风格明暗双主题、陶墨原版、森林和暮色。可选像素狐狸「小柿」会随工作状态变化。无需权限。",
       "category": "themes",
       "icon": "pro.mira/icon.png",
       "cover": "pro.mira/cover.png",
       "permissions": [],
       "contributes": {
         "themes": [
+          "pro.mira/themes/claude-light.json",
+          "pro.mira/themes/claude-dark.json",
           "pro.mira/themes/paper.json",
-          "pro.mira/themes/ink.json"
+          "pro.mira/themes/ink.json",
+          "pro.mira/themes/forest-light.json",
+          "pro.mira/themes/forest-dark.json",
+          "pro.mira/themes/dusk-light.json",
+          "pro.mira/themes/dusk-dark.json"
+        ],
+        "pets": [
+          {
+            "id": "ember",
+            "title": "Ember",
+            "titleZh": "小柿",
+            "sheet": "pro.mira/pets/ember.webp",
+            "sheetVersion": 1
+          }
         ]
       }
     }

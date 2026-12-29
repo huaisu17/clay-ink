@@ -2,22 +2,29 @@
 
 English | [Chinese](README.zh-CN.md)
 
-Two Claude-inspired color themes for Mira. **Paper** pairs warm ivory with terracotta. **Ink** uses charcoal and a softer apricot accent. Both include chat bubbles, sidebar and composer colors, syntax highlighting, and a 16-color ANSI terminal palette.
+Eight native themes and an optional pixel fox for Mira. For the closest match to the Claude desktop look in DSH, choose **Claude · Light** or **Claude · Dark**.
 
-![Color samples for Paper and Ink](pro.mira/cover.png)
+![Illustration of light and dark palettes with Ember](pro.mira/cover.png)
 
-The illustration previews the palettes. Mira keeps its own fonts and layout.
+The cover illustrates the palettes. Mira controls fonts, layout and the floating pet's position.
 
-## Install
+| Pair | Appearance |
+| --- | --- |
+| Claude | White or near-black canvas, neutral sidebar, subtle chat bubbles, terracotta buttons and blue links |
+| Paper & Ink | Original warm ivory and charcoal pair from 1.0, unchanged |
+| Forest | Misty green or deep pine with jade accents |
+| Dusk | Pale lavender or violet-black with iris accents |
 
-1. In Mira, open **Settings → Plugins** and install **Clay & Ink** when listed. To try it directly, download the [v1.0.0 archive](https://github.com/huaisu17/clay-ink/archive/refs/tags/v1.0.0.zip) and unzip it. Under **Add your own → Add from local folder**, select the folder containing `plugin.json`.
-2. Open **Settings → Appearance & Language** and choose **Clay & Ink · Paper** or **Clay & Ink · Ink**.
-3. To switch back, choose your previous theme. You can then uninstall the plugin under **Plugins**.
+Each theme includes syntax highlighting and a 16-color ANSI terminal palette. The six new themes use Mira's native working ring, message entrance and theme transition where supported. Disable theme animations in Appearance to keep the colors still.
 
-## Scope and verification
+## Try it
 
-The plugin contains theme data and artwork. It requests no permissions, runs no scripts, and has no network or model dependencies.
+1. In **Settings → Plugins**, install or update **Clay & Ink**. For local installation, unzip [v1.1.0](https://github.com/huaisu17/clay-ink/archive/refs/tags/v1.1.0.zip) and select the folder containing `plugin.json` under **Add your own → Add from local folder**.
+2. Choose a theme under **Settings → Appearance & Language**. To follow the system, set a light and a dark theme. Switch back by selecting your previous theme.
+3. Optionally choose **Ember** in Mira's desktop pet picker. The fox has nine action rows including typing, waiting and checking. The pet floats independently and can be turned off.
 
-The editable JSON files live in [pro.mira/themes](pro.mira/themes). Run `mirasim-publish plugin check .` from the repository root to check the package. Both themes pass Mira's 13 text contrast checks.
+## Scope and credits
 
-Independent community project, unaffiliated with Anthropic or Mira. No Claude logos or font files are included. [MIT license](LICENSE).
+No permissions, scripts, network access, or model calls. Run `mirasim-publish plugin check .` to validate the plugin. All eight themes passed Mira's 13 text contrast checks each.
+
+Palette data adapted from [Nwflower's dsh-claude-style](https://github.com/Nwflower/dsh-claude-style/blob/master/docs/STYLE.md) under the [MIT license](LICENSE). The fox artwork is original. No upstream engine, fonts, logos or character assets are bundled. This independent project is unaffiliated with Anthropic, Mira or DSH.
