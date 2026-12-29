@@ -1,0 +1,34 @@
+{
+  "name": "clay-ink",
+  "version": "1.0.0",
+  "description": "Two Claude-inspired themes for Mira. Paper pairs warm ivory with terracotta. Ink brings the same palette to soft charcoal. Includes syntax and terminal colors. No permissions required.",
+  "author": {
+    "name": "huaisu17"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mira-plugin",
+    "theme",
+    "claude-inspired",
+    "dark",
+    "light"
+  ],
+  "extensions": {
+    "pro.mira": {
+      "apiVersion": 1,
+      "displayName": "Clay & Ink",
+      "displayNameZh": "陶墨 · Claude 风格主题",
+      "descriptionZh": "浅色「Paper」用暖白纸色衬托陶橙，深色「Ink」用炭灰搭配柔和杏橙。两套配色覆盖对话、代码和终端。无需权限，可在「设置 › 外观与语言」中选用。",
+      "category": "themes",
+      "icon": "pro.mira/icon.png",
+      "cover": "pro.mira/cover.png",
+      "permissions": [],
+      "contributes": {
+        "themes": [
+          "pro.mira/themes/paper.json",
+          "pro.mira/themes/ink.json"
+        ]
+      }
+    }
+  }
+}
