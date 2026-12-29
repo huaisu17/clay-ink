@@ -1,41 +1,41 @@
 {
   "version": 1,
-  "label": "Claude · Light",
+  "label": "Claude · 晨笺 Dawn",
   "family": "light",
   "colors": {
-    "bg": "#ffffff",
-    "chrome": "#fafafa",
+    "bg": "#fffcf8",
+    "chrome": "#faf6f2",
     "fg": "#161616",
     "accent": "#d97757"
   },
   "tokens": {
-    "--surface-0": "#ffffff",
-    "--surface-1": "#fafafa",
-    "--surface-2": "#ffffff",
-    "--surface-3": "#f4f4f4",
-    "--surface-elev": "#ffffff",
-    "--th-rail": "#ececec",
+    "--surface-0": "#fffcf8",
+    "--surface-1": "#faf6f2",
+    "--surface-2": "#fffdfa",
+    "--surface-3": "#f5ede7",
+    "--surface-elev": "#fffefc",
+    "--th-rail": "#efe4da",
     "--th-fg": "#161616",
     "--th-fg-2": "#3d3d3d",
     "--th-fg-3": "#515151",
-    "--th-fg-4": "#646464",
-    "--th-fg-5": "#717171",
-    "--th-fg-faint": "#818181",
+    "--th-fg-4": "#554941",
+    "--th-fg-5": "#60544e",
+    "--th-fg-faint": "#776c63",
     "--th-fg-6": "#c6c6c6",
-    "--edge-subtle": "#e9e9e9",
-    "--edge-default": "#dedede",
-    "--edge-strong": "#cfcfcf",
+    "--edge-subtle": "rgba(82, 45, 28, 0.105)",
+    "--edge-default": "rgba(82, 45, 28, 0.18)",
+    "--edge-strong": "rgba(82, 45, 28, 0.3)",
     "--accent": "#d97757",
     "--accent-text": "#184f95",
     "--accent-fg": "#100d0b",
     "--accent-dim": "rgba(217, 119, 87, 0.5)",
-    "--brand-glow-a": "rgba(217, 119, 87, 0.28)",
-    "--brand-glow-b": "rgba(217, 119, 87, 0.12)",
+    "--brand-glow-a": "rgba(193, 76, 40, 0.78)",
+    "--brand-glow-b": "rgba(225, 145, 74, 0.64)",
     "--th-control-bg": "#ffffff",
-    "--th-control-bg-h": "#f4f4f4",
-    "--th-sidebar": "#fafafa",
-    "--th-header": "rgba(255, 255, 255, 0.96)",
-    "--th-modal-bg": "#ffffff",
+    "--th-control-bg-h": "#fff8f4",
+    "--th-sidebar": "rgba(251, 246, 241, 0.68)",
+    "--th-header": "rgba(255, 252, 248, 0.86)",
+    "--th-modal-bg": "#fffefc",
     "--th-primary": "#d97757",
     "--th-primary-fg": "#100d0b",
     "--th-primary-h": "#e78563",
@@ -47,8 +47,8 @@
     "--th-err-dot": "#c64643",
     "--th-info": "#235981",
     "--th-info-dot": "#347baf",
-    "--th-running": "#70696b",
-    "--th-running-dot": "#898781",
+    "--th-running": "#8c3c22",
+    "--th-running-dot": "#d97757",
     "--syn-keyword": "#af214d",
     "--syn-string": "#296133",
     "--syn-number": "#90451c",
@@ -77,24 +77,24 @@
     "--term-ansi-13": "#884491",
     "--term-ansi-14": "#126e74",
     "--term-ansi-15": "#fffefa",
-    "--th-bubble-own": "#f4f2f3",
+    "--th-bubble-own": "#f5e9e0",
     "--th-count-fg": "#ffffff",
     "--th-count": "#184f95",
     "--th-action": "#184f95",
-    "--th-bubble": "#ffffff",
+    "--th-bubble": "#fffcf8",
     "--th-on-ink": "#ffffff",
-    "--th-window": "#fafafa",
-    "--th-focus": "#184f95",
+    "--th-window": "transparent",
+    "--th-focus": "#8c3c22",
     "--th-action-fg": "#ffffff",
-    "--th-menu-on": "#e6e6e6",
-    "--th-selected-bg": "#e6e6e6",
-    "--th-nav-bg": "#fafafa",
-    "--th-nav-hover": "#f4f4f4",
-    "--th-nav-on": "#e6e6e6",
-    "--th-nav-on-fg": "#184f95",
-    "--th-row-hover": "#f4f4f4",
-    "--th-row-on": "#e6e6e6",
-    "--th-row-on-fg": "#184f95"
+    "--th-menu-on": "#f5dfd1",
+    "--th-selected-bg": "#f5dfd1",
+    "--th-nav-bg": "#f6eee7",
+    "--th-nav-hover": "#f6eae2",
+    "--th-nav-on": "#f5dfd1",
+    "--th-nav-on-fg": "#8c3c22",
+    "--th-row-hover": "#f6eae2",
+    "--th-row-on": "#f5dfd1",
+    "--th-row-on-fg": "#8c3c22"
   },
   "style": {
     "corners": "round",
@@ -102,8 +102,45 @@
     "bubble": "round"
   },
   "motion": {
-    "run": "ring",
+    "scene": {
+      "preset": "liquid",
+      "colors": [
+        "#fff7ed",
+        "#ed9360",
+        "#ca6742"
+      ],
+      "speed": 0.24,
+      "still": "assets/clay-flow-light.webp"
+    },
+    "run": "beam",
+    "pointer": "light",
+    "select": "liquid",
     "message": "rise",
     "switch": "reveal"
-  }
+  },
+  "surfaceOpacity": 0.76,
+  "images": [
+    {
+      "area": "window",
+      "source": "assets/clay-flow-light.webp",
+      "size": "cover",
+      "position": [
+        50,
+        50
+      ]
+    },
+    {
+      "area": "welcome",
+      "source": "assets/clay-folio-light.webp",
+      "size": 32,
+      "position": [
+        98,
+        98
+      ],
+      "opacity": 0.69,
+      "mobile": {
+        "hidden": true
+      }
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "clay-ink",
-  "version": "1.1.0",
-  "description": "Eight themes for Mira, including a Claude-inspired light and dark pair, plus Ember, an optional pixel fox. No permissions required.",
+  "version": "1.2.0",
+  "description": "Eight themes for Mira, including Claude Dawn and Ember with warm liquid motion, pointer lighting and a book illustration on new chats. Optional pixel fox. No permissions required.",
   "author": {
     "name": "huaisu17"
   },
@@ -18,7 +18,7 @@
       "apiVersion": 1,
       "displayName": "Clay & Ink",
       "displayNameZh": "陶墨 · Claude 风格主题",
-      "descriptionZh": "八套配色，含 Claude 桌面风格明暗双主题、陶墨原版、森林和暮色。可选像素狐狸「小柿」会随工作状态变化。无需权限。",
+      "descriptionZh": "Claude 晨笺与余烬采用暖色流光背景，随鼠标移动，工作时输入框有双光束。另含六套配色与可选像素狐狸「小柿」。无需权限。",
       "category": "themes",
       "icon": "pro.mira/icon.png",
       "cover": "pro.mira/cover.png",
